@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Impares</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+ <body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Impares</h1>
+
+            <p>Digite o intervalo de Númeroas abaixo para soma os ímpares</p>
+
+            <label for="txt1CaixaDeTexto">Digite o Número inicial:</label><input type="text" id="txtInicial">
+
+            <label for="txt1CaixaDeTexto">Digite o Número Final:</label><input type="text" id="txtFinal">
+
+            <button onclick="botao_click()">Somar Ímpares</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var inicialTexto = document.getElementById("txtInicial").value;
+
+            var finalTexto = document.getElementById("txtFinal").value;
+
+            var inicial = parseInt(inicialTexto);
+
+            var final = parseInt(finalTexto);
+
+            var soma = 0;
+
+            for (var i = inicial; i <= final; i++) {
+
+                var resto = i % 2;
+
+                if (resto > 0) {
+
+                   //forma 2 de descobrir o resto
+                    soma += i;
+                }
+
+            }
+
+                alert(soma);
+
+            }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Bom Dia, Boa Tarde ou Boa Noite</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Bom Dia, Boa Tarde ou Boa Noite</h1>
+
+            <button onclick="botao_click()">Dizer Bom Dia, Boa Tarde ou Boa Noite</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var horaAtual = new Date().getHours();
+
+            if (horaAtual < 12) {
+                alert("Bom Dia");
+            }
+            else if (horaAtual >= 12 && horaAtual < 18) {
+                alert("Boa Tarde");
+            }
+            else if (horaAtual >= 18) {
+                alert("Boa Noite");
+            }
+        }
+
+
+    </script>
+
+</body>
+</html>

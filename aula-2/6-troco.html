@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Troco</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Troco</h1>
+
+            <p>Calculadora</p>
+
+            <label for="txt1CaixadeTexto1">Preço Un:</label><input type="number" id="preco">
+
+            <label for="txt1CaixadeTexto2">Quantidade:</label><input type="number" id="quantidade">
+
+            <label for="txt1CaixadeTexto3">Valor Recebido:</label><input type="number" id="valrecebido">
+
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var preco = document.getElementById("preco").value;
+
+            var preco = parseFloat(preco);
+
+            var quantidade = document.getElementById("quantidade").value;
+
+            var quantidade = parseFloat(quantidade);
+
+            var valorRecebido = document.getElementById("valrecebido").value;
+
+            var valrecebido = parseFloat(valrecebido);
+          
+            var troco = valorRecebido - (preco * quantidade);
+
+            var mensagemTroco = "Troco do Cliente: " + troco;
+
+            alert(mensagemTroco);
+
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Carro</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Carro</h1>
+
+            <p>Preencha as informações abaixo para calcular o Consumo Médio do Carro:</p>
+
+            <label for="txt1caixaDeTexto1">Distância Percorrida (KM):</label><input type="number" id="distancia">
+
+            <label for="txt1caixaDeTexto2">Gasto Total de Combustível (LT):</label><input type="text" id="combustivelgasto">
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var distanciaPercorrida = document.getElementById("distancia").value;
+
+            var distancia = parseFloat(distancia);
+
+            var combustivelGasto = document.getElementById("combustivelgasto").value;
+
+            var combustivelgasto = parseFloat(combustivelgasto);
+
+            var consumoMedio = distanciaPercorrida / combustivelGasto;
+
+            var mensagem = "O consumo médio do Carro é " + consumoMedio + "Km por Litro";
+
+            alert(mensagem);
+
+
+
+
+        }
+
+    </script>
+
+</body>
+</html>

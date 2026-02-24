@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Glicose</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Glicose</h1>
+
+            <p>Descubra a Clssificação da sua Glicose:</p>
+
+            <label for="txt1CaixaDeTexto">Quantidade de Glicose:</label><input type="number"id="quantidadeGlicose">
+
+            <button onclick="botao_click()">Descobrir</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var quantidadeGlicose = document.getElementById("quantidadeGlicose").value;
+
+            var valorGlicose = parseInt(quantidadeGlicose);
+
+            var mensagem = "";
+
+            if (valorGlicose <= 100) {
+                mensagem = "NORMAL";
+            }
+            else if (valorGlicose > 100 && valorGlicose <= 140) {
+                mensagem = "ELEVADO";
+            }
+            else if (valorGlicose > 140) {
+                mensagem = "DIABETES";
+            }
+            alert(mensagem);
+
+            
+        }
+
+    </script>
+
+</body>
+</html>
